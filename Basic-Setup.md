@@ -1,3 +1,6 @@
+> _Special thanks to Carlos Pernas and Faiza Akbar for providing this instructions._ <br>
+> These are the instructions to run a basic job in the MINERvA framework. It is aimed to be used within the context of the MINERvA reconstruction for the 2x2 demonstrator.
+
 * Source the current software release from Open Science Grid (OSG), an international consortium that provides computing infrastructure for science:
 ```bash
 source /cvmfs/minerva.opensciencegrid.org/minerva/software_releases/v22r1p1/setup.sh
