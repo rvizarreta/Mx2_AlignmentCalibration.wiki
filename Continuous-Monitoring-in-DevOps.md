@@ -19,8 +19,12 @@ Automated process by which one can observe and detect compliance issues and secu
 
 **Continuous Monitoring Tools in DevOps:**
 
- - _Monitoring Tools_: Complete visibility of all systems every time. For example: Sensu, Nagios, Prometheus.
- - _Configuration Management Tools_: Allow you to automate the provisioning and deployment of systems. You can implement version control and automated testing. For example: Ansible, Chef, Puppet. 
-- _Alerting Tools_: Actions and information system alerts. For example: PagerDuty, Slack, Servicenow. 
-- _Metric Storage_: Storage system. For example: influxdb, AWS, splunk.
- - _Visualization Tools_: Combine all dat and visualize it on customizable dashboards.
+* _Monitoring Tools:_ Complete visibility of all systems every time. For example: Sensu, Nagios, Prometheus.
+
+* _Configuration Management Tools:_ Allow you to automate the provisioning and deployment of systems. You can implement version control and automated testing. For example: Ansible, Chef, Puppet. 
+
+* _Alerting Tools:_ Actions and information system alerts. For example: PagerDuty, Slack, Servicenow. 
+
+* _Metric Storage:_ Storage system. For example: influxdb, AWS, splunk.
+
+* _Visualization Tools:_ Combine all dat and visualize it on customizable dashboards. For example: GRAFANA.
