@@ -10,3 +10,4 @@
 
 * [📖 Continuous Monitoring in DevOps](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Continuous-Monitoring-in-DevOps)
 * [⚙️ Grafana Installation](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Grafana-Installation)
+* [🦠 Covid Example](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Covid-Example)
