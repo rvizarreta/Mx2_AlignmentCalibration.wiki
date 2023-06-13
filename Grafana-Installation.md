@@ -28,3 +28,5 @@ Then, just go to your browser and use port 3000 to access to the login page:
 <img width="300" alt="image" src="https://github.com/rvizarreta/PhD_HEP_Repo/assets/34606228/6fa13383-f870-4299-b364-83967bf942f5">
 
 Grafana uses _admin_ as default username and password.
+
+Now, in order to start using all the tools from Grafana, we need to have a datasource such as InfluxDB or Prometheus.
