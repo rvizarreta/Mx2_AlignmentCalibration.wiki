@@ -23,6 +23,11 @@ That's all. Now go back to /nearlinetest directory and run:
 ```bash
 ./submit_single_nearline.sh
 ```
+
+Don't forget to source if you just shh-in:
+```bash
+source /cvmfs/minerva.opensciencegrid.org/minerva/software_releases/v22r1p1/setup.sh
+```
 <img width="500" alt="image" src="https://github.com/rvizarreta/PhD_HEP_Repo/assets/34606228/904c4de1-57de-496b-9713-71b346fa186e">
 
 
