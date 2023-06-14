@@ -24,7 +24,7 @@ That's all. Now go back to /nearlinetest directory and run:
 ./submit_single_nearline.sh
 ```
 
-Don't forget to source if you just shh-in:
+Don't forget to source before submitting if you just shh-in:
 ```bash
 source /cvmfs/minerva.opensciencegrid.org/minerva/software_releases/v22r1p1/setup.sh
 ```
