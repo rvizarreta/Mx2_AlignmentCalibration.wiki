@@ -7,6 +7,6 @@ cp -r /minerva/app/users/cpernas/cmtuser/Minerva_v22r1p1_2x2/Det/MinervaXmlCondi
 
 Our /cmtuser/Minerva_v... should now have the following content:
 
-<img src="https://github.com/rvizarreta/PhD_HEP_Repo/assets/34606228/d090bcf4-7ea0-4f40-a4ea-4a499d8dbcbe" width="500">
+<img width="731" alt="image" src="https://github.com/rvizarreta/PhD_HEP_Repo/assets/34606228/3e098294-21ce-4641-84af-2a1eaf506f2a">
 
 That's it, now we have the last version of the 2x2 geometry ready to be used.
