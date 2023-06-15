@@ -6,7 +6,7 @@ source /cvmfs/minerva.opensciencegrid.org/minerva/software_releases/v22r1p1/setu
 ```
 <img src="https://github.com/rvizarreta/PhD_HEP_Repo/assets/34606228/14552f1e-a2e9-4a83-af63-bca1a44bd4e2" width="500">
 
-* Assuming you are in your $HOME area after SSHing to MINERvA, create a new directory inside /cmtuser:
+* Assuming you are in your $HOME area after SSHing to MINERvA (this means `/minerva/app/users/{USER}/cmtuser/`), create a new directory inside /cmtuser:
 
 ```bash
 mkdir cmtuser/Minerva_v22r1p1_2x2
@@ -28,9 +28,7 @@ setenvMinerva v22r1p1_2x2
 
 Remove the __2x2_ from the second line and save it.
 
-* Ok, now we have to build each package individually.If you go to cmtuser/Minerva_v22r1p1_2x2 you will see each of these packages. We are going to build them one by one:
-
-<img src="https://github.com/rvizarreta/PhD_HEP_Repo/assets/34606228/6da19362-4276-41e1-8bc8-b622a6860adb)" width="500">
+* Ok, now we have to build each package individually.Go to cmtuser/Minerva_v22r1p1_2x2. We are going to build them one by one:
 
 Run the following code to build these packages:
 
@@ -44,6 +42,10 @@ cvs co Cal/PedestalSuppression
 cvs co Event/MinervaEvent
 cvs co Rec/ChronoBuncher
 ```
+
+Final result would look like:
+
+<img src="https://github.com/rvizarreta/PhD_HEP_Repo/assets/34606228/6da19362-4276-41e1-8bc8-b622a6860adb)" width="500">
 
 Go to each of these package paths, you will see a /cmt folder for each one. Inside of each /cmt folder run (with the exception of Online/mnvdaqrunscripts, that one is not required):
 
