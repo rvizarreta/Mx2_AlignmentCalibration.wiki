@@ -41,6 +41,9 @@ cvs co Cal/CalibrationTools
 cvs co Cal/PedestalSuppression
 cvs co Event/MinervaEvent
 cvs co Rec/ChronoBuncher
+
+# Added later due to output files not being generated
+cvs co Cal/RockMuonCalibration
 ```
 
 Final result would look like:
