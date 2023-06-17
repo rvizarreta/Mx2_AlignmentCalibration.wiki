@@ -1,4 +1,4 @@
-This instructions serve as a repository of the most important commands used in VIM:
+This instructions serve as a repository of the most important commands used in VIM, from [this source](https://opensource.com/article/19/3/getting-started-vim):
 
 Once you open a file `vim file_name.opts` you are accessing NORMAL mode, which means you can only read and scroll. You can always verify that you are in normal mode by pressing ESC.
 
