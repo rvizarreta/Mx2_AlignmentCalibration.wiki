@@ -30,7 +30,7 @@ Remove the __2x2_ from the second line and save it.
 
 * Ok, now we have to build each package individually.Go to cmtuser/Minerva_v22r1p1_2x2. We are going to build them one by one:
 
-Run the following code to build these packages:
+MINERvA uses CVS (Concurrent Versions System), a version control system used by Fermilab that stores files in a central repository. To uses this files, we need to check out the files/folders we require. Making a check-out creates a local copy we can modify as convenient. Then we can put them back (commit) to the repository, but that is a story for another day. We need to check out the following folders to continue with the installation:
 
 ```bash
 cvs co Tools/DaqRecv
