@@ -4,11 +4,15 @@
 
 * [🎮 How to use VIM](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/How-to-Use-VIM)
 
+***
+
 ### Mx2 Tracker Reco
 
 * [✅ Basic Setup](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Basic-Setup)
 * [⚙️ Update Geometry](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Update-Geometry)
 * [⛳️ Submit Job](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Submit-Job)
+
+***
 
 ### Mx2 Grafana Implementation
 
