@@ -1,7 +1,5 @@
 <img width="1030" alt="image" src="https://github.com/rvizarreta/PhD_HEP_Repo/assets/34606228/9b8e550a-60a6-4eab-ad58-ba04a51e7408">
 
-## CONTENT
-
 ### The Basics
 
 * [🎮 How to use VIM](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/How-to-Use-VIM)
