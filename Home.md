@@ -1,4 +1,4 @@
-<img width="1030" alt="image" src="https://github.com/rvizarreta/PhD_HEP_Repo/assets/34606228/28569a86-4a88-4402-a5df-b20367e23dfd">
+<img width="1030" alt="image" src="https://github.com/rvizarreta/PhD_HEP_Repo/assets/34606228/9b8e550a-60a6-4eab-ad58-ba04a51e7408">
 
 ## CONTENT
 
