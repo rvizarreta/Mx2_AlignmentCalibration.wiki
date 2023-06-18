@@ -1,4 +1,13 @@
-The options file is where we specify what algorithms you want when you run a job. As a sample, our options file look like:
+The following steps might be confusing if you are doing it for the first time. It is not hard and require almost none previous training, but if you have issues understanding don't hesitate to reach out!
+
+The options file is where we specify what algorithms you want when you run a job. It is located in `/minerva/app/users/{USER}/cmtuser/Minerva_v22r1p1_2x2/Tools/DaqRecv/options/Nearline_2x2.opts`. This file is constantly changing, so it is a bit hard to keep track of it when you copy it from another person's local environment. When I run this for the first time, I got multiple errors saying that files were not found. The simple solution is that you open the file from the person you are copying from and compare it to yours line by line. You will notice it is almost the same, just with some additional lines of code. You should copy this additional line to your options file and make sure the paths are set to your repository and not the one from the person you are copying. You may also realize that some of these paths point to `/minerva/data` and not to `/minerva/app`. This is because we use both paths to store different things:
+
+* `/minerva/data` is used to store files and histograms.
+* `/minerva/app` is used to store macros/code.
+
+At this point you may already have change the paths to your work area (or environment, or repository, whatever you want to call it). However, you may have noticed that you don't have these files/folders! instead of creating them, just cp them from the person you are taking as reference. Make sure you copy them in the same location as the paths indicate. Use `pwd` to verify the location.
+
+As a sample, our options file look like:
 
 ```opts
 //-----------------------------------------------------------
