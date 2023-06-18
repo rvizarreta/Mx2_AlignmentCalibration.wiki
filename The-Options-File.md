@@ -102,7 +102,7 @@ BuildRawEventAlg.FirstEvent = 1;
 ApplicationMgr.EvtSel       = "NONE";
 // ALYSIA CHANGED THIS TO SPEED IT UP
 //ApplicationMgr.EvtMax       = 50;
-ApplicationMgr.EvtMax       = -50;
+ApplicationMgr.EvtMax       = -50;        // Number of events, right now 50 events
 
 //--------------------------------------------------------------
 // Output files
