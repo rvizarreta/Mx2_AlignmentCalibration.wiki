@@ -59,6 +59,22 @@ cmt make
 ```
 <img src="https://github.com/rvizarreta/PhD_HEP_Repo/assets/34606228/1c76231f-11f0-4384-822d-a8bed2734f4d)" width="500">
 
+Finally, in your code in `/minerva/app/users/rvizarr/cmtuser/Minerva_v22r1p1_2x2/Cal/RockMuonCalibration/src/RockMuonCalibrationAlg.cpp` comment the following lines:
+
+```bash
+  if( !m_isTestBeam && !m_outerDetector ) {
+     error() << "Could not retrieve outer detector!" << endmsg;
+     return StatusCode::FAILURE;
+  }
+```
+
+Save it and then go back to `/minerva/app/users/{USER}/cmtuser/Minerva_v22r1p1_2x2/Cal/RockMuonCalibration/cmt/` and do:
+
+```bash
+source setup.sh
+cmt make
+```
+
 This is all the basic setup we need to start working with MINERvA in the context of the 2x2 module. 
 
 
