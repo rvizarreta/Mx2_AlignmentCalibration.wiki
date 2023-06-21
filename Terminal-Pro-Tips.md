@@ -1,0 +1,30 @@
+## Copy file from GPVM to my local environment
+
+Sometimes we need to work in our local environment rather than in the gpvm because, well, it is more efficient, especially when working with ROOT files. To do this, we just need to run:
+
+```bash
+scp {host}:{source_file_path} {local_path}
+```
+
+However, depending on how you configured your `ssh_config` you may face authentication errors (as I did). My suggestion for this is to update your `ssh_config` file with:
+
+```bash
+Host host_name
+  Hostname hostname.fnal.gov # In my case this would be minervagpvm05.fnal.gov
+  User username
+  ForwardX11 yes
+  ForwardX11Trusted yes
+  GSSAPIAuthentication yes
+  GSSAPIDelegateCredentials yes
+  # GSSAPITrustDns yes
+  # GSSAPIKeyExchange yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile=/dev/null
+  PreferredAuthentications gssapi,gssapi-with-mic
+```
+
+If you recall from the instructions about how to configure your local computer with kerberos and ssh-ing to MINERvA OR DUNE ([here](https://wiki.dunescience.org/wiki/DUNE_Computing/Getting_Started_Tutorial#Getting_Accounts_and_Logging_In_at_Fermilab)), you can notice that there we used host *.fnal.gov, which will host any hostname of IP address. However, with the code above we are using our own host configuration. Now each time we would want to ssh we just need to:
+
+```bash
+ssh host_name
+```
