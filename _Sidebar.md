@@ -3,6 +3,7 @@
 ### The Basics
 
 * [🎮 How to use VIM](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/How-to-Use-VIM)
+* [👾 Terminal Pro Tips](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Terminal-Pro-Tips)
 
 ### Mx2 Tracker Reco
 
