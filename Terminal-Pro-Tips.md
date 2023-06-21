@@ -23,7 +23,7 @@ Host host_name
   PreferredAuthentications gssapi,gssapi-with-mic
 ```
 
-If you recall from the instructions about how to configure your local computer with kerberos and ssh-ing to MINERvA OR DUNE ([here](https://wiki.dunescience.org/wiki/DUNE_Computing/Getting_Started_Tutorial#Getting_Accounts_and_Logging_In_at_Fermilab)), you can notice that there we used host *.fnal.gov, which will host any hostname of IP address. However, with the code above we are using our own host configuration. Now each time we would want to ssh we just need to:
+If you recall from the instructions about how to configure your local computer with kerberos and ssh-ing to MINERvA or DUNE ([here](https://wiki.dunescience.org/wiki/DUNE_Computing/Getting_Started_Tutorial#Getting_Accounts_and_Logging_In_at_Fermilab)), you can notice that there we used host *.fnal.gov, which will host any hostname of IP address. However, with the code above we are using our own host configuration. Now each time we would want to ssh we just need to:
 
 ```bash
 ssh host_name
