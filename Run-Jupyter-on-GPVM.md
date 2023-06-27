@@ -12,7 +12,7 @@ Use the oldest version of python you have installed.
 2) Once we create the virtual environment, source it to activate it each time you want to work with the notebook:
 
 ```bash
-source venv\Scripts\activate
+source env/bin/activate
 ```
 
 3) Once activated we have the freedom to install whatever we want, even if it is not supported by Fermilab. In my case I installed [uproot](https://hsf-training.github.io/hsf-training-uproot-webpage/index.html). To use Jupyter, you must install Jupyter lab (or Jupyter notebook, but I prefer Jupyter lab):
