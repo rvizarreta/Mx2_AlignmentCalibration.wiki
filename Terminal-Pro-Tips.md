@@ -1,6 +1,6 @@
 ## Copy file from GPVM to my local environment
 
-Sometimes we need to work in our local environment rather than in the gpvm because, well, it is more efficient, especially when working with ROOT files. To do this, we just need to run:
+Sometimes we need to work in our local environment rather than in the gpvm because, well, it is more efficient, especially when working with ROOT files. To copy a file from our GPVM to our local we just need to run:
 
 ```bash
 scp {host}:{source_file_path} {local_path}
