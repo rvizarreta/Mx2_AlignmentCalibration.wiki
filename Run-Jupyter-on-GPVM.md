@@ -1,6 +1,6 @@
 Running Jupyter on a GPVM sounds like a dream for anyone who appreciates their time. Luckily, we can do this following this simple steps (for Mac only, it might work for Windows/Linux but with some intermediate steps):
 
-1) Create a python [environment](https://www.geeksforgeeks.org/using-jupyter-notebook-in-virtual-environment/) in a central location. I personally have it on `/nashome/r/rvizarr/management`:
+1) Create a python [environment](https://www.freecodecamp.org/news/how-to-setup-virtual-environments-in-python/) in a central location. I personally have it on `/nashome/r/rvizarr/management`:
 
 ```bash
 # Creating new virtual environment called 'env'
