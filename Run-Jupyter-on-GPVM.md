@@ -4,8 +4,10 @@ Running Jupyter on a GPVM sounds like a dream for anyone who appreciates their t
 
 ```bash
 # Creating new virtual environment called 'env'
-python -m venv env
+python3.6 -m venv env
 ```
+
+Use the oldest version of python you have installed.
 
 2) Once we create the virtual environment, source it to activate it each time you want to work with the notebook:
 
