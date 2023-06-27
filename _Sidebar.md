@@ -4,6 +4,7 @@
 
 * [🎮 How to use VIM](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/How-to-Use-VIM)
 * [👾 Terminal Pro Tips](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Terminal-Pro-Tips)
+* [☁️ Run Jupyter on GPVM](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Run-Jupyter-on-GPVM)
 
 ### Mx2 Tracker Reco
 
