@@ -1,6 +1,6 @@
-## Using Python Environment
+## Using UpROOT Only 
 
-Running Jupyter on a GPVM sounds like a dream for anyone who appreciates their time. Luckily, we can do this following this simple steps (for Mac only, it might work for Windows/Linux but with some intermediate steps):
+Running Jupyter on a GPVM sounds like a dream for anyone who appreciates their time. Luckily, we can do this following this simple steps (this works if you use Python 2.6 provided by sourcing on MINERvA):
 
 1) Create a python [environment](https://www.freecodecamp.org/news/how-to-setup-virtual-environments-in-python/) in a central location. I personally have it on `/nashome/r/rvizarr/management`:
 
@@ -41,14 +41,36 @@ Here, 1200 is the port number where you will be working locally, pick the one yo
 
 7) Finally, go to `localhost:1200` (or the port number you selected) in your browser and that's it! A fully functional Jupyter.
 
-## Using Conda Environment
+## Using PyROOT and UpROOT together
 
-1) Download the MiniConda [MiniConda](https://conda.io/projects/conda/en/stable/user-guide/install/linux.html#install-linux-silent) file locally and copy it to your GPVM using:
+1) This is a bit more complicated. I could not find an intuitive way to use a notebook with UpROOT and PyROOT together using python 2.6 provided by sourcing on MINERvA. Luckily, we are working on [DUNE](https://dune.github.io/computing-training-basics-short/03-data-management/index.html), which means we have access to additional resources.
+
+Let's start by setting up our environment:
 
 ```bash
-scp {../Miniconda3-py310_23.3.1-0-Linux-x86_64.sh} {HOST_NAME):{GPVM LOCATION}
+source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
 ```
-2) Once on the GPVM, go to the installed location and do:
+
+Now let's get DUNE LArSOFT software by:
+
+```bash
+ setup dunesw $DUNESW_VERSION -q e20:prof
+```
+
+2) Excellent! With this now we have Python 3.9 or a more recent version. Also, it works with the pip command which means we can install uproot, Jupyter lab, and other libraries. Notice that we have Numpy and ROOT by default, so we don't have to instale them!
+
+3) To use Jupyter, you must install Jupyter lab (or Jupyter notebook, but I prefer Jupyter lab):
+
+```bash
+pip install jupyterlab
+```
+
+4) Be careful, if you just run `jupyter lab` it won't work. You may need to change your $PATH variable and use the one where the `jupyter-lab` command is installed: `nashome/{USERNAME FIRTS LETTER}/{USERNAME}/.local/bin/`. What I prefer doing instead of messing the $PATH variable is to run:
+```bash
+/nashome/r/rvizarr/.local/bin/jupyter-lab 
+```
+
+5) Now it should be working. From this point you can just refer to step 4) of the previous section.
 
 ## Additional Notes
 
