@@ -3,12 +3,13 @@
 Sometimes we need to work in our local environment rather than in the gpvm because, well, it is more efficient, especially when working with ROOT files. To copy a file from our GPVM to our local we just need to run:
 
 ```bash
-scp {local_path} {host_name}:{GPVM_path} 
+scp {host_name}:{source_file_path} {local_path}
 ```
 
 You can also do the opposite process, this means sending files from your local path to the GPVM:
+
 ```bash
-scp {host_name}:{source_file_path} {local_path}
+scp {local_path} {host_name}:{GPVM_path} 
 ```
 
 However, depending on how you configured your `ssh_config` you may face authentication errors (as I did). My suggestion for this is to update your `ssh_config` file with:
