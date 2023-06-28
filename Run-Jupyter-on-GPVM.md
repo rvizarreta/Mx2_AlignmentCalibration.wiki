@@ -1,3 +1,5 @@
+## Using Python Environment
+
 Running Jupyter on a GPVM sounds like a dream for anyone who appreciates their time. Luckily, we can do this following this simple steps (for Mac only, it might work for Windows/Linux but with some intermediate steps):
 
 1) Create a python [environment](https://www.freecodecamp.org/news/how-to-setup-virtual-environments-in-python/) in a central location. I personally have it on `/nashome/r/rvizarr/management`:
@@ -38,6 +40,15 @@ Here, 1200 is the port number where you will be working locally, pick the one yo
 {PORT NUMBER} is the port number we got from step 4). Finally, from {HOST} you will need to put the host name you use for SSH. See [here](https://github.com/rvizarreta/Mx2_Detector/wiki/Terminal-Pro-Tips) if you don't have it. If everything worked, you should access the Fermilab GPVM with no error messages.
 
 7) Finally, go to `localhost:1200` (or the port number you selected) in your browser and that's it! A fully functional Jupyter.
+
+## Using Conda Environment
+
+1) Download the MiniConda [MiniConda](https://conda.io/projects/conda/en/stable/user-guide/install/linux.html#install-linux-silent) file locally and copy it to your GPVM using:
+
+```bash
+scp {../Miniconda3-py310_23.3.1-0-Linux-x86_64.sh} {HOST_NAME):{GPVM LOCATION}
+```
+2) Once on the GPVM, go to the installed location and do:
 
 ## Additional Notes
 
