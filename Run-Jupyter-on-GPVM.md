@@ -48,6 +48,7 @@ Here, 1200 is the port number where you will be working locally, pick the one yo
 Let's start by setting up our environment:
 
 ```bash
+export DUNESW_VERSION=v09_48_01d00
 source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
 ```
 
