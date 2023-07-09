@@ -14,7 +14,32 @@ InfluxDB is a time-series database for tracking real-time data from operations m
 * **Tags:** Additional information stored as strings and metadata.
 
 ## Basic commands:
-The last version of InfluxDB allows you to use a UI interface to create and manage buckets. Because that is out of the scope of our desired implementation, we will focus only on the basic shell commands. However, notice that for creating a new bucket you will have to use the UI interface as explained in the documentation. I couldn't find a way to use the terminal for that.
+The last version of InfluxDB allows you to use a UI interface to create and manage buckets. Because that is out of the scope of our desired implementation, we will focus only on the basic shell commands as explained [here](https://www.youtube.com/watch?v=Vq4cDIdz_M8). However, notice that for creating a new bucket you will have to use the UI interface as explained in the documentation. I couldn't find a way to use the terminal for that.
 
-To open the InfluxDB shell:
+To open the InfluxDB shell (assuming you already started a influxDB session using `Influxd`):
 
+```bash
+influx v1 shell
+```
+
+Show buckets (databases):
+```bash
+show databases
+```
+
+Use bucket named 'datatest':
+```bash
+use datatest
+```
+
+Insert measurement, field, and value:
+```bash
+insert cpu,host=node1 value=10
+insert cpu,host=node2 value=20
+insert cpu,host=node3 value=15
+```
+
+See all elements from cpu:
+```bash
+select * from cpu
+```
