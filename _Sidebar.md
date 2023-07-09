@@ -22,4 +22,5 @@
 
 * [📖 Continuous Monitoring in DevOps](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Continuous-Monitoring-in-DevOps)
 * [💾 Getting Started with InfluxDB](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Influx-DB)
+* [🐍 Send Data to InfluxDB Using Python](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Send-to-Influx-DB-with-Python)
 * [⚙️ Grafana Installation](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Grafana-Installation)
