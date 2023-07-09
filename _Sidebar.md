@@ -21,4 +21,5 @@
 ### Mx2 Grafana Implementation
 
 * [📖 Continuous Monitoring in DevOps](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Continuous-Monitoring-in-DevOps)
+* [💾 Getting Started with InfluxDB](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Influx-DB)
 * [⚙️ Grafana Installation](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Grafana-Installation)
