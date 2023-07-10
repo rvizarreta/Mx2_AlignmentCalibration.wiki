@@ -1,6 +1,10 @@
 <img width="1026" alt="image" src="https://github.com/rvizarreta/PhD_HEP_Repo/assets/34606228/87a1c217-dfc4-47a2-ae90-84ca79564526">
 
-For a reference of historical versions of the original code by MINERvA refer to the CVS Analysis Framework [here](https://cdcvs.fnal.gov/cgi-bin/public-cvs/cvsweb-public.cgi/AnalysisFramework/?cvsroot=mnvsoft).
+***
+
+For a reference of historical versions of the original code by MINERvA refer to the **CVS Analysis Framework** [here](https://cdcvs.fnal.gov/cgi-bin/public-cvs/cvsweb-public.cgi/AnalysisFramework/?cvsroot=mnvsoft).
+
+***
 
 ### The Basics
 
