@@ -34,3 +34,18 @@ If you recall from the instructions about how to configure your local computer w
 ```bash
 ssh host_name
 ```
+
+Otherwise don't worry about it and just made the usual configuration on your ssh_config file:
+
+```bash
+Host *.fnal.gov
+  ForwardX11 yes
+  ForwardX11Trusted yes
+  GSSAPIAuthentication yes
+  GSSAPIDelegateCredentials yes
+  # GSSAPITrustDns yes
+  # GSSAPIKeyExchange yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile=/dev/null
+  PreferredAuthentications gssapi,gssapi-with-mic
+```
