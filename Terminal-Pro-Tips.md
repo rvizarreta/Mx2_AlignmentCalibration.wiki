@@ -49,3 +49,28 @@ Host *.fnal.gov
   UserKnownHostsFile=/dev/null
   PreferredAuthentications gssapi,gssapi-with-mic
 ```
+
+## Using SCREEN as a Terminal Multiplexer
+
+This will allow us to create and manage multiple terminal session within a single ssh. The concept behind it relies on detach/attach instances such that they keep running in the background. For example, let's create an instance were the backend will run:
+
+```bash
+screen -S backend 
+```
+
+Once in there, you can work as normal and everything will stay in that instance. Do not forget to detach once you are done to keep it running on background by the shortcut: `ctrl+a d`.
+
+To reattach to our detached session just do:
+
+```bash
+screen -r backend
+```
+
+To see all open sessions just do: 
+
+```bash
+screen -ls
+```
+
+
+
