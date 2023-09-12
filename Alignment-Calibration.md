@@ -18,3 +18,9 @@ source make_readNT.sh /minerva/data/users/rvizarr/minervacal/rawfiles v10r8pre 8
 
 Notice that `rawfiles` contain our .root files with the following structure: `RockMuonCalib_00040048_0001.root`. The numbers in this name are the run and subrun number, respectively. 
 
+Finally, run the alignment algorithm:
+
+```bash
+root -l DoAlignment.C
+```
+
