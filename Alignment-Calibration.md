@@ -24,3 +24,12 @@ Finally, run the alignment algorithm:
 root -l DoAlignment.C
 ```
 
+This will generate the AlignmentBook.pdf file that you can download. 
+
+To build the xml file required for geometry, run:
+
+```bash
+python AlignmentXMLPrinter.py
+```
+
+
