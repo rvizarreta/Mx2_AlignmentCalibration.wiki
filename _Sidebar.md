@@ -14,8 +14,9 @@
 * [💽 The Options File](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/The-Options-File)
 * [⛳️ Submit Job](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Submit-Job)
 
-### Mx2 Calibration
+### Mx2 MINERvA
 
 * [📐 Alignment Calibration](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Alignment-Calibration)
+* [📈 MINERvA DAQ](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/minerva-daq)
 
 
