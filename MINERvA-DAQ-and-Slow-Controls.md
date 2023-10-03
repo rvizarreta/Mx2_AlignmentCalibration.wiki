@@ -1,4 +1,4 @@
-Data source: 
+Data sources: 
 * Connection: https://cdcvs.fnal.gov/redmine/projects/argoncube-2x2-demonstrator/wiki/Wiki
 * DAQ Config: https://cdcvs.fnal.gov/redmine/projects/argoncube-2x2-demonstrator/wiki/DAQ_Software_Configuration
 * Run DAQ: https://cdcvs.fnal.gov/redmine/projects/argoncube-2x2-demonstrator/wiki/Ac2x2-labf-operations_
