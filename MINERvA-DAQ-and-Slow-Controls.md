@@ -1,4 +1,7 @@
-Data source: https://cdcvs.fnal.gov/redmine/projects/argoncube-2x2-demonstrator/wiki/Wiki
+Data source: 
+* Connection: https://cdcvs.fnal.gov/redmine/projects/argoncube-2x2-demonstrator/wiki/Wiki
+* DAQ Config: https://cdcvs.fnal.gov/redmine/projects/argoncube-2x2-demonstrator/wiki/DAQ_Software_Configuration
+* Run DAQ: https://cdcvs.fnal.gov/redmine/projects/argoncube-2x2-demonstrator/wiki/Ac2x2-labf-operations_
 
 The vnc servers are always running and automatically starts when the computer boots. When connecting for the first time your browser will display a security warning. You are tunneling through ssh so the connection is secure. To access acdaq account in MINOS we need to connect to srv03 through a double SSH tunnel: 
 
@@ -26,6 +29,8 @@ Then we need to setup our DAQ environment:
 cd
 source ./setupdaqenv.sh
 ```
+
+# Slow Controls
 
 Now we can start the slow controls:
 
@@ -63,4 +68,45 @@ Go to `File/Load hwcfg from file` and load the off file.
 ![image](https://github.com/rvizarreta/Mx2_AlignmentCalibration/assets/34606228/0b67a7d9-dcd4-4a41-a823-b3c803242d1f)
 
 When you click open you will see it scrolls through all the chips on the FEB. Sometimes this just makes stuff to fix automatically.
+
+### **Go to Network Fuse Panel** 
+
+In a new browser open:
+
+* http://nfp1.fnal.gov/INDEX.HTM 
+* http://nfp2.fnal.gov/INDEX.HTM 
+* http://nfp3.fnal.gov/INDEX.HTM 
+
+This allows you to see the FEBs status for each chain. You can also turn it on/off. You can set all the spares off if you want, doesn't really matter.
+
+<img width="951" alt="image" src="https://github.com/rvizarreta/Mx2_AlignmentCalibration/assets/34606228/fa14c998-4626-49b5-be45-a52fc9398354">
+
+# Run the DAQ
+
+To run the DAQ you need to run:
+
+```bash
+./acquisitionmanager.sh
+./dispatcher.sh
+./runcontrol.sh
+```
+
+This will open the run control GUI:
+
+![image](https://github.com/rvizarreta/Mx2_AlignmentCalibration/assets/34606228/0d761f7b-0c91-4fe4-95e8-9eacfe14b4ba)
+
+To do anything you first need to `request control`. It runs in terms of subruns. Each run is a pre-defined number of events. Once you are done you press `relinquish control`.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
