@@ -17,6 +17,6 @@
 ### Mx2 MINERvA
 
 * [📐 Alignment Calibration](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Alignment-Calibration)
-* [📈 MINERvA DAQ](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/minerva-daq)
+* [📈 MINERvA DAQ and Slow Controls](https://github.com/rvizarreta/Mx2_AlignmentCalibration/wiki/MINERvA-DAQ-and-Slow-Controls)
 
 
