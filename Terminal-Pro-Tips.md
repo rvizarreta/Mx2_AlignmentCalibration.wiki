@@ -12,7 +12,7 @@ You can also do the opposite process, this means sending files from your local p
 scp {local_path} {host_name}:{GPVM_path} 
 ```
 
-However, depending on how you configured your `ssh_config` you may face authentication errors (as I did). My suggestion for this is to update your `ssh_config` file with:
+However, depending on how you configured your `ssh_config` (`/private/etc/ssh/ssh_config`) you may face authentication errors (as I did). My suggestion for this is to update your `ssh_config` file with:
 
 ```bash
 Host host_name
