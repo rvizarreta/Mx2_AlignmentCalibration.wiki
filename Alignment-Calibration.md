@@ -13,10 +13,10 @@ cd /minerva/app/users/rvizarr/NDMx2/RockMuonCalibration/scripts/alignment_2x2
 Now create playlist file:
 
 ```bash
-source make_readNT.sh /minerva/data/users/rvizarr/minervacal/rawfiles v10r8pre 847 2 898 11
+source make_readNT.sh /dune/app/users/rvizarr/Mx2_AlignmentCalibration v10r8pre 847 2 898 11
 ```
 
-Notice that `rawfiles` contain our .root files with the following structure: `RockMuonCalib_00040048_0001.root`. The numbers in this name are the run and subrun number, respectively. 
+Notice that `rawfiles` contain our .root files with the following structure: `{SomeText}_00040048_0001_{MoreText}.root`. The numbers in this name are the run and subrun number, respectively. 
 
 Finally, run the alignment algorithm:
 
