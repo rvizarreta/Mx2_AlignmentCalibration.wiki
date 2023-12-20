@@ -7,13 +7,13 @@ source /cvmfs/minerva.opensciencegrid.org/minerva/software_releases/v22r1p1/setu
 Now go to the location where the calibration is:
 
 ```bash
-cd /minerva/app/users/rvizarr/NDMx2/RockMuonCalibration/scripts/alignment_2x2
+cd /dune/app/users/rvizarr/Mx2_AlignmentCalibration
 ```
 
 Now create playlist file:
 
 ```bash
-source make_readNT.sh /dune/app/users/rvizarr/Mx2_AlignmentCalibration v10r8pre 847 2 898 11
+source make_readNT.sh /pnfs/dune/persistent/users/cpernas/RockMuon_nTuples/pass2_12_14_2023 v10r8pre 847 2 898 11
 ```
 
 Notice that `rawfiles` contain our .root files with the following structure: `{SomeText}_00040048_0001_{MoreText}.root`. The numbers in this name are the run and subrun number, respectively. 
