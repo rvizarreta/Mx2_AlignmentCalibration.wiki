@@ -19,6 +19,6 @@ cvs update -d
 cvs commit -m 'message'
 ```
 
-You can see the cvs repository here https://cdcvs.fnal.gov/cgi-bin/public-cvs/cvsweb-public.cgi/AnalysisFramework/?cvsroot=mnvsoft;only_with_tag=Mx2_Init to verify that your changes have been committed successfully. Notice that the additions you made need to be approved first, so you will probably see the updated files only at the beginning. 
+You can see the CVS repository here https://cdcvs.fnal.gov/cgi-bin/public-cvs/cvsweb-public.cgi/AnalysisFramework/?cvsroot=mnvsoft;only_with_tag=Mx2_Init to verify that your changes have been committed successfully. Notice that the additions you made need to be approved first, so you will probably see the updated files only at the beginning. CVS places new folders and files that are not on the MAIN branch in the attic folder.
 
 
