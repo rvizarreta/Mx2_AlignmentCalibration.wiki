@@ -19,5 +19,6 @@
 * [📐 Alignment Calibration](https://github.com/rvizarreta/PhD_HEP_Repo/wiki/Alignment-Calibration)
 * [📈 MINERvA DAQ and Slow Controls](https://github.com/rvizarreta/Mx2_AlignmentCalibration/wiki/MINERvA-DAQ-and-Slow-Controls)
 * [⛅️ Commit to Mx2 Branch](https://github.com/rvizarreta/Mx2_AlignmentCalibration/wiki/Commit-to-Mx2-Branch)
+* [🖇️ Setup A2818 Driver](https://github.com/rvizarreta/Mx2_AlignmentCalibration/wiki/Setup-A2818-Driver)
 
 
