@@ -1,4 +1,4 @@
-The A2818 is used for communication between our computer and the A2818 controller in our MINERvA crates. According the CAEN [documentation](https://www.caen.it/?downloadfile=3980): The Mod. A2818 is a “Plug and Play” card, any Operating System detects its installation or removal from the PC automatically; the card does not need to be manually configured by the User. It is plug on the PC motherboard.
+The A2818 is used for communication between our computer and the A2818 controller in our MINERvA crates. According the CAEN [documentation](https://www.caen.it/?downloadfile=3980): The Mod. A2818 is a “Plug and Play” card, any Operating System detects its installation or removal from the PC automatically; the card does not need to be manually configured by the User. **It is plug on the PC motherboard.**
 
 <img width="233" alt="image" src="https://github.com/rvizarreta/Mx2_AlignmentCalibration/assets/34606228/ed5fa813-4691-4d00-8512-7b02e390c90f">
 
@@ -10,4 +10,17 @@ make
 sh a2818_load
 ```
 
-However, we need to make this run automatically.
+However, we need to make this run automatically. To do this is to add a Udev rule to load the module automatically when the A2818 is connected. First, we go to the `/etc/udev/rules.d/` directory and create the file `99-a2818.rules`. The 99 prefix indicates the priority in where this command will be run, the lower the number the higher the priority. 
+
+Now add the following command to the file:
+
+```bash
+ACTION=="add", KERNEL=="a2818", RUN+="/sbin/insmod /home/nfs/minerva/caen/A2818Drv-1.24/a2818.ko"
+```
+
+After making this, you won't need to manually load the module every time you open a new terminal session. The Udev rule should automatically load the kernel module. You can test this by running:
+
+```bash
+dmesg | grep a2818
+```
+<img width="714" alt="image" src="https://github.com/rvizarreta/Mx2_AlignmentCalibration/assets/34606228/ee7522dd-4129-4449-bace-2d8d70753f30">
