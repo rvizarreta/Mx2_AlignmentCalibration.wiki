@@ -2,6 +2,14 @@ The A2818 is used for communication between our computer and the A2818 controlle
 
 <img width="233" alt="image" src="https://github.com/rvizarreta/Mx2_AlignmentCalibration/assets/34606228/ed5fa813-4691-4d00-8512-7b02e390c90f">
 
+First, let's make sure the card is installed:
+
+```bash
+lspci | grep PLX
+```
+
+![image](https://github.com/rvizarreta/Mx2_AlignmentCalibration/assets/34606228/d6d3523d-9cf3-4df4-937b-54566b745677)
+
 From the official driver documentation, to install the device driver we run (assuming a kernel >= 2.6):
 
 ```bash
