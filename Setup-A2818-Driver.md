@@ -10,7 +10,7 @@ lspci | grep PLX
 
 ![image](https://github.com/rvizarreta/Mx2_AlignmentCalibration/assets/34606228/d6d3523d-9cf3-4df4-937b-54566b745677)
 
-From the official driver documentation, to install the device driver we run (assuming a kernel >= 2.6):
+Good! It is installed. From the official driver documentation, to install the device driver we run (assuming a kernel >= 2.6):
 
 ```bash
 cp ./Makefile.2.6-3.x Makefile
