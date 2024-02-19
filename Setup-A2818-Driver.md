@@ -10,7 +10,19 @@ make
 sh a2818_load
 ```
 
-However, we need to make this run automatically. To do this is to add a Udev rule to load the module automatically when the A2818 is connected. First, we go to the `/etc/udev/rules.d/` directory and create the file `99-a2818.rules`. The 99 prefix indicates the priority in where this command will be run, the lower the number the higher the priority. 
+Notice that to run the last command we need two things:
+1)  Have root access.
+2) `a2818.ko` needs additional permissions. If not, we will get this:
+
+![image](https://github.com/rvizarreta/Mx2_AlignmentCalibration/assets/34606228/004d0ef9-5524-4c9f-97b5-a7f06302d01e)
+
+Give the permissions required just by:
+
+```bash
+chmod 777 a2818.ko
+```
+
+We need to make this run automatically. To do this is to add a Udev rule to load the module automatically when the A2818 is connected. First, we go to the `/etc/udev/rules.d/` directory and create the file `99-a2818.rules`. The 99 prefix indicates the priority in where this command will be run, the lower the number the higher the priority. 
 
 Now add the following command to the file:
 
