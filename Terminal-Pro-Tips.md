@@ -72,5 +72,11 @@ To see all open sessions just do:
 screen -ls
 ```
 
+Sometimes, because of the AL9 new security process management the "killUserProcesses" property is set to "yes" by default, killing all user processes running in the background after the login session terminates. To make it work, the loginctl command should be used to configure the login manager and then to enable lingering such that the user manager is spawned at boot and kept after logouts.
+
+```bash
+loginctl enable-linger <username>
+```
+
 
 
