@@ -12,6 +12,8 @@ lspci | grep PLX
 
 Good! It is installed. In case it says it is not, then someone should remove the A2818 card, rebooting, and check lspci again. 
 
+Go to the official caen drivers directory: `/home/nfs/minerva/caen` and cd into the latest version. If you download any newer version, this is the place to store it.
+
 From the official driver documentation, to install the device driver we run (assuming a kernel >= 2.6):
 
 ```bash
