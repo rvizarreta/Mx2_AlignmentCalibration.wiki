@@ -3,7 +3,10 @@ To run the alignment calibration, we nee to run the script inside a SL7 containe
 ```bash
 /exp/dune/app/users/cpernas/runSL7Apptainer.sh
 ``` 
-
+Go to your work area:
+```bash
+cd /exp/dune/app/users/rvizarr/Mx2BuildArea
+```
 Now source your environment:
 
 ```bash
@@ -15,10 +18,7 @@ In case that didn't work, do instead:
 ```bash
 source container_2x2_dunegpvm_setup.sh
 ```
-Go to your work area:
-```bash
-cd /exp/dune/app/users/rvizarr/Mx2BuildArea
-```
+
 
 Now create playlist file:
 
