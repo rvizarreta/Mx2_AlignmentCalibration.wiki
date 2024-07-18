@@ -18,7 +18,10 @@ In case that didn't work, do instead:
 ```bash
 source container_2x2_dunegpvm_setup.sh
 ```
-
+Go to your work area again in case the source put you in the wrong place:
+```bash
+cd /exp/dune/app/users/rvizarr/Mx2BuildArea
+```
 
 Now create playlist file:
 
