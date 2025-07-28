@@ -50,6 +50,14 @@ Host *.fnal.gov
   PreferredAuthentications gssapi,gssapi-with-mic
 ```
 
+Also, for the newest MAC software: The Kerberos ticket was initially stored using macOS’s default KCM credential cache, which some tools (like SSH with GSSAPI) and FNAL systems don’t recognize. By unsetting KRB5CCNAME and explicitly setting it to a file-based path (/tmp/krb5cc_$(id -u)), you redirected Kerberos to use a ticket format compatible with those tools. Running kinit rvizarr@FNAL.GOV then correctly placed the ticket in that file, allowing SSH to authenticate successfully.
+
+```bash
+launchctl unsetenv KRB5CCNAME
+export KRB5CCNAME=/tmp/krb5cc_$(id -u)
+kinit rvizarr@FNAL.GOV
+```
+
 ## Using SCREEN as a Terminal Multiplexer
 
 This will allow us to create and manage multiple terminal session within a single ssh. The concept behind it relies on detach/attach instances such that they keep running in the background. For example, let's create an instance were the backend will run:
